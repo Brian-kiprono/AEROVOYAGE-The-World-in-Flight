@@ -197,6 +197,7 @@ export const DESTINATIONS: Destination[] = [
     tagline: 'A botanical island city-state anchored by architectural greenery.',
     summary:
       'Equatorial gardens interwoven with maritime trade history, Peranakan shophouses, and one of aviation’s most celebrated airport terminals.',
+    image: '/src/assets/images/dest_singapore_marina_1795795007084.jpg',
     accentGradient: 'from-emerald-900/60 via-slate-900/75 to-slate-950',
     bestSeason: 'February – April',
     timeZone: 'SGT (UTC+8)',
@@ -224,6 +225,7 @@ export const DESTINATIONS: Destination[] = [
     tagline: 'Gilded temple spires rising beside the winding Chao Phraya.',
     summary:
       'A vibrant riverine metropolis where long-tail boats, incense-scented courtyards, and contemporary sky-rail districts coexist.',
+    image: '/src/assets/images/dest_bangkok_chao_1795795008040.jpg',
     accentGradient: 'from-amber-900/60 via-slate-900/75 to-slate-950',
     bestSeason: 'November – February',
     timeZone: 'ICT (UTC+7)',
@@ -251,6 +253,7 @@ export const DESTINATIONS: Destination[] = [
     tagline: 'Centuries of maritime architecture along the tidal Thames.',
     summary:
       'One of the world’s busiest transatlantic aviation hubs, opening onto Georgian squares, royal parks, and riverside museums.',
+    image: '/src/assets/images/dest_london_thames_1795795008694.jpg',
     accentGradient: 'from-slate-700/60 via-slate-900/75 to-slate-950',
     bestSeason: 'May – September',
     timeZone: 'GMT / BST (UTC+0/+1)',
@@ -306,6 +309,7 @@ export const DESTINATIONS: Destination[] = [
     tagline: 'Two millennia of travertine domes, pines, and Mediterranean light.',
     summary:
       'Coastal pine groves at Fiumicino give way to seven hills layered with classical forums, Renaissance fountains, and terracotta piazzas.',
+    image: '/src/assets/images/dest_rome_skyline_1795795008904.jpg',
     accentGradient: 'from-orange-900/50 via-slate-900/75 to-slate-950',
     bestSeason: 'April – June & September',
     timeZone: 'CET (UTC+1)',
@@ -389,6 +393,7 @@ export const DESTINATIONS: Destination[] = [
     tagline: 'Sculpted harbour sails overlooking the Pacific horizon.',
     summary:
       'Built around one of the world’s largest natural harbours, Sydney pairs sandstone headlands and surf beaches with effortless Pacific connectivity.',
+    image: '/src/assets/images/dest_sydney_harbour_1795795009252.jpg',
     accentGradient: 'from-sky-800/60 via-slate-900/75 to-slate-950',
     bestSeason: 'September – November & Mar – May',
     timeZone: 'AEST (UTC+10)',
