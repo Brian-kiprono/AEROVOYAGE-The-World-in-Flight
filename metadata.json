@@ -1,0 +1,6 @@
+{
+  "name": "AEROVOYAGE — The World in Flight",
+  "description": "An immersive, interactive 3D aviation and global travel experience featuring a customizable passenger aircraft, cabin exploration, complete flight simulation, interactive 3D globe, and travel planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
